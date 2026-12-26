@@ -1,0 +1,13 @@
+2026-12-20 09:05:11 INFO server Server started on port 8000
+2026-12-20 09:12:40 INFO auth Login success user=asha ip=192.168.1.10
+2026-12-20 09:15:02 WARNING auth Login failed user=ravi ip=10.0.0.7
+2026-12-20 09:15:09 WARNING auth Login failed user=ravi ip=10.0.0.7
+2026-12-20 09:15:15 ERROR auth Account locked user=ravi ip=10.0.0.7
+2026-12-20 10:01:33 INFO payment Order 501 paid user=asha
+2026-12-20 10:04:58 ERROR database Connection timeout after 30 seconds
+2026-12-20 10:05:30 ERROR database Connection timeout after 45 seconds
+this line is broken and should be counted
+2026-12-20 10:22:10 INFO auth Login success user=meena ip=192.168.1.22
+2026-12-20 11:00:00 CRITICAL database Database is down
+2026-12-20 11:02:14 INFO database Database connection restored
+ 
